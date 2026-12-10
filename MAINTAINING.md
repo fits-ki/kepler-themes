@@ -18,7 +18,7 @@ The gate (`check` in `.github/workflows/check.yml`) judges a pull request with t
 - [ ] Settings, Actions, General: set "Fork pull request workflows from outside collaborators" to "Require approval for all outside collaborators".
 - [ ] Settings, Pages: set Source to "GitHub Actions". `publish.yml` deploys the index from `main`.
 - [ ] Settings, Environments, github-pages: limit deployment branches to `main`.
-- [ ] Keep pinned actions current with Dependabot (`.github/dependabot.yml`) or by hand.
+- [ ] Keep pinned actions current by hand.
 
 ## Reviewing
 
